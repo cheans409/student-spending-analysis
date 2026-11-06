@@ -1,0 +1,3 @@
+scenario,records,above_resources,share_pct,median_gap_if_short,gaps_up_to_250
+Income only,1000,986,98.6,757.5,68
+Income + all listed aid,1000,705,70.5,455.0,192
